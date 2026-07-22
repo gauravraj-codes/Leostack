@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    
+    <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+
+    }
+
+    body {
+        background: none;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+ 
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 5%;
+        background: #fff;
+        border-bottom: 1px solid transparent;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        transition: background 0.3 ease, box-shadow 0.3 ease, border 0.3 ease;
+    }
+
+    header.scrolled {
+        background-color: rgb(250, 250, 227);
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.16);
+        border-bottom: 1px solid #fffcfc;
+    }
+
+    .main-content {
+        flex: 1;
+        width: 100%;
+        max-width: 800px;
+        margin: 50px auto;
+        padding: 0 20px;
+        text-align: left;
+    }
+    h1{
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 2.5rem;
+        color: #333;
+        }
+
+    h3{
+        margin-top: 20px;
+        margin-bottom: 10px;
+        font-size: 1.5rem;
+        color: #47484a;
+        padding-bottom: 10px;
+        border-bottom: 1px solid #ccc;
+        padding-left: 10px;
+            }
+
+    p{
+        margin-bottom: 15px;
+        font-size: 1rem;
+        color: #444;
+        line-height: 1.6;
+        text-align: left;
+            }
+
+    ul{
+        margin-bottom: 15px;
+        font-size: 1rem;
+        line-height: 1.7;
+            }
+
+    li{
+        margin-bottom: 10px;
+        font-size: 1rem;
+        color: #444;
+            }
+
+    .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+
+        }
+
+    .login-button{
+        background-color: green;
+        color: #ffff;
+        padding: 5px 10px;
+        text-decoration: none;
+        border-radius: 5px;
+        border: 1px solid transparent;
+        transition: 0.3s;
+
+    }
+
+    .logo-text {
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        /* NAVBAR*/
+    .navbar {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+    .nav-links {
+            text-decoration: none;
+            font-size: 1rem;
+            color: #333;
+            transition: 0.3s;
+
+        }
+
+    .nav-links:hover {
+            color: blue;
+        }
+
+
+    .footer {
+        width: 100%;
+        text-align: center;
+        padding: 20px;
+        background-color: #f1f1f1;
+        border-top: 1px solid #ccc;
+        margin-top: 0;
+    }
+
+</style>
+</head>
+
+<body>
+    <header>
+        <div class="logo-container">
+            <a href="./index.html">
+                <img src="./Lion Logo Vector Illustration PNG Images _ EPS Free Download - Pikbest.jpg" height="25"
+                    width="25" alt=""></a>
+            <span class="logo-text">LeoStack</span>
+        </div>
+         <nav class="navbar" align="right" id="navbar">
+            <a class="nav-links" href="./about.html" target="_blank">About</a>
+            <a class="nav-links" href="./contact.html" target="blank">Contact</a>
+            <a class="nav-links" href="./media.html" target="blank">Media</a>
+            <a class="nav-links login-button" href="./login.html" target="blank">Login</a>
+        </nav>
+    </header>
+    <div class="main-content">
+    <h1>Welcome to LeoStack</h1>
+    <p>We are a team of passionate developers dedicated to creating innovative solutions for the modern web.</p>
+    <h3>Our Story</h3>
+    <p>Our mission is to empower businesses and individuals with cutting-edge web technologies that drive growth and
+        success.</p>
+    <p>Founded with a passion for clean design and efficient development, LeoStack Technologies is a platform built by
+        developers, for developers. We started as a small project to create fast, reliable, and highly responsive web
+        layouts, and today we aim to solve real-world digital problems through innovative software solutions. Whether
+        you are looking for design inspiration, cutting-edge technology stacks, or clean source code, LeoStack is here
+        to empower your journey.</p>
+    <h3>What We Do</h3>
+    <p>We specialize in web development, UI/UX design, and digital solutions that help businesses thrive in the online
+        world. Our team is committed to delivering high-quality products that meet the needs of our clients and users.
+    </p>
+    <p>At LeoStack, we are committed to delivering high-quality solutions that meet the needs of our clients and users.
+        Our team of experienced developers and designers work tirelessly to create innovative products that are both
+        functional and visually appealing. We believe in the power of collaboration and strive to build strong
+        relationships with our clients, ensuring that their vision is brought to life through our work.</p>
+    <p>We are constantly exploring new technologies and trends in the web development industry to stay ahead of the
+        curve. Our goal is to provide our clients with the best possible solutions that not only meet their current
+        needs but also anticipate future challenges. We take pride in our work and are dedicated to helping businesses
+        succeed in the ever-evolving digital landscape.</p>
+    <h3>Our Values</h3>
+    <ul>
+        <li>Integrity</li>
+        <li>Innovation</li>
+        <li>Excellence</li>
+        <li>Collaboration</li>
+    </ul>
+
+
+    <h3>Our Team</h3>
+    <p>Meet the talented individuals who make LeoStack possible.</p>
+    <ul>
+        <li>Gaurav Raj - Founder & CEO</li>
+        <li>Dharmendra Yadav - Lead Developer</li>
+        <li>Roshan Kumar Singh - UI/UX Designer</li>
+        <li>Priyanshu Gupta - Marketing Specialist</li>
+    </ul>
+    </div>
+        <footer class="footer">
+        
+            <p>2026 LeoStack Technologies. All rights reserved.</p>
+            <hr>
+        </footer>
+
+
+</body>
+
+</html>

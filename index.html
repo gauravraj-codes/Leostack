@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeoStack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="logo-container">
+            <a href="./index.html">
+                <img src="./Lion Logo Vector Illustration PNG Images _ EPS Free Download - Pikbest.jpg" height="25"
+                    width="25" alt=""></a>
+            <span class="logo-text">LeoStack</span>
+        </div>
+
+        <nav class="navbar" align="right" id="navbar">
+            <a class="nav-links" href="./about.html" target="_blank">About</a> 
+            <a class="nav-links" href="./contact.html" target="blank">Contact</a> 
+            <a class="nav-links" href="./media.html" target="blank">Media</a> 
+            <a class="nav-links login-button" href="./login.html" target="blank">Login</a>
+        </nav>
+
+        <!-- NAVBAR(MOBILE ONLY) -->
+         <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+         </div>
+
+    </header><br>
+
+    <!-- Hero Secton -->
+    <section class="container hero ">
+        
+                           <!-- LEFT PART -->
+                <div class="hero-text">
+                   
+                        <h1 class="hero-title">Welcome to Our Website</h1>
+                        <p class="section-para">LeoStack
+                            LeoStack is a powerful all-in-one cloud platform built for modern developers and tech teams.
+                            We
+                            combine fast web hosting, secure data storage, and smart network monitoring into one simple
+                            dashboard. Inspired by the strength and speed of a lion, our mission is to give you total
+                            control
+                            over your technology stack so your apps can run smoothly, safely, and at peak performance
+                            around
+                            the
+                            world.</p>
+
+                        <h3 class="section-title">Why Choose LeoStack?</h3>
+                        <p class="section-para">
+                            Lightning Fast Speed: Built on modern infrastructure to ensure your website or app loads
+                            instantly
+                            for users anywhere in the world.
+
+                            Ironclad Security: Automated firewalls and constant threat monitoring keep your digital
+                            assets
+                            safe
+                            from cyber attacks.
+
+                            Simple Management: Control your servers, databases, and code deployments from one clean,
+                            beginner-friendly dashboard.</p>
+                   
+                </div>
+
+                <!-- RIGHT PART -->
+
+                <div class="hero-image-box">
+                    
+                        <img src="./Gemini_Generated_Image_h17ccsh17ccsh17c (1).png" alt="" height="250"
+                            class="hero-image">
+                        <h3 class="image-caption">Figure:LeoStack</h3>
+                    
+                </div>
+        
+    </section><br><br>
+
+    <!-- TEXTIMONIAL CARD -->
+    <section class="container testimonial">
+        <h2 class="section-title">What Our Users Say</h2>
+
+        <div class="testimonial-container">
+            <div class="testimonial-card">
+                <p class="testimonial-text">"LeoStack has transformed the way we manage our web applications. The speed
+                    and
+                    reliability are unmatched!"</p>
+                <p class="testimonial-author">- Alex Johnson, CTO of TechCorp</p>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"The security features of LeoStack give us peace of mind. We can focus on
+                    development without worrying about threats."</p>
+                <p class="testimonial-author">- Maria Rodriguez, Lead Developer at InnovateX</p>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Managing our servers has never been easier. The dashboard is intuitive and
+                    powerful."</p>
+                <p class="testimonial-author">- Liam Smith, Founder of CodeCrafters</p>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"LeoStack's customer support is top-notch. They helped us resolve issues
+                    quickly
+                    and efficiently."</p>
+                <p class="testimonial-author">- Emily Davis, Product Manager at WebSolutions</p>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"The performance improvements we've seen since switching to LeoStack are
+                    incredible. Our users love it!"</p>
+                <p class="testimonial-author">- Noah Wilson, CTO of AppMasters</p>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- FOOTER -->
+    <footer align="center" class="footer">
+        <hr>
+        <p>2026 LeoStack Technologies. All rights reserved.</p>
+
+    </footer>
+
+    <script>
+
+        // Hamburger Logic       
+        const hamburger = document.getElementById("hamburger");
+        const navbar = document.getElementById("navbar");
+
+        hamburger.addEventListener("click", () => {
+            navbar.classList.toggle("active");
+            hamburger.classList.toggle("open")
+        });
+
+        // Scroll Effect
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add("scrolled") 
+            } else {   
+                header.classList.remove("scrolled")
+                
+            }
+        })
+    </script>
+
+</body>
+
+</html>

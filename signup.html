@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+
+        body {
+            background: none;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;     
+            min-height: 100vh;
+               
+        }
+    
+        .container{
+            background: #fff;
+            padding: 30px;
+            width: 450px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+            text-align: center;
+            align-self: center;
+                    
+        }
+
+        .main-content{
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 5%;
+            background: #fff;
+            border-bottom: 1px solid transparent;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            transition: background 0.3 ease, box-shadow 0.3 ease, border 0.3 ease;
+        }
+
+        .header.scrolled {
+            background-color: rgb(250, 250, 227);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.16);
+            border-bottom: 1px solid #fffcfc;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+
+        }
+
+        .logo-text {
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        /* NAVBAR*/
+        .navbar {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .nav-links {
+            text-decoration: none;
+            font-size: 1rem;
+            color: #333;
+            transition: 0.3;
+
+        }
+
+        .nav-links:hover {
+            color: blue;
+        }
+          
+
+       
+
+        h2 {
+            margin-bottom: 20px;
+            color: #333;
+            font-size: 28px;
+        }
+
+        label {
+            float: left;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #555;
+        }
+
+        input[type="password"],
+        input[type="text"] {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            outline: none;
+            transition: all 0.3s;
+        }
+
+        input[type="password"],
+        input[type="text"]:hover {
+            border-color: #007bff;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 12px;
+            background: #007bff;
+            color: #fff;
+            border: none;
+            font-size: 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background: #0056b3;
+        }
+
+        p {
+            margin-top: 15px;
+            color: #333;
+            font-size: 15px;
+        }
+
+        a {
+            color: rgba(0, 17, 255, 0.979);
+            font-weight: bold;
+            text-decoration: none;
+
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header" id="header">
+        <div>
+            <a href="./index.html">
+                <img src="./Lion Logo Vector Illustration PNG Images _ EPS Free Download - Pikbest.jpg" height="25"
+                    width="25" alt=""></a>
+            <span>LeoStack</span>
+        </div>
+
+        <nav class="navbar" id="navbar">
+            <a class="nav-links" href="./about.html" target="_blank">About</a>
+            <a class="nav-links" href="./contact.html" target="blank">Contact</a>
+            <a class="nav-links" href="./media.html" target="blank">Media</a>
+            <a class="nav-links login-button" href="./login.html" target="blank">Login</a>
+        </nav>
+    </header>
+
+<main class="main-content">
+    <div class="container">
+        <h2>Signup</h2>
+        <form action="">
+
+            <label for="">Username:</label>
+            <input type="text" placeholder="Enter username" required>
+            <br><br>
+            <label for="">Email Id:</label>
+            <input type="text" placeholder="Enter email Id" required>
+            <br><br>
+
+            <label for="">Password:</label>
+            <input type="password" placeholder="Enter password" required>
+            <br><br>
+            <label for="">Confirm Password:</label>
+            <input type="password" placeholder="Enter confirm password" required>
+            <br><br>
+            <input type="checkbox" required> I agree to the <a href="#">Terms and Conditions</a>
+            <br><br>
+
+            <input type="submit" value="Signup">
+            <p>Already have an account? <a href="./login.html">Login here</a></p>
+        </form>
+    </div>
+</main>
+     <footer class="footer" align="center">
+        <hr>
+        <p>2026 LeoStack Technologies. All rights reserved.</p>
+
+    </footer>
+
+
+</body>
+
+</html>
